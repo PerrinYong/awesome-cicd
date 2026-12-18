@@ -58,6 +58,7 @@
 - [Gradle](https://gradle.org/) – Build automation tool for JVM-based projects.
 - [Maven](https://maven.apache.org/) – Dependency management and build tool for Java.
 - [pytest](https://docs.pytest.org/) – Popular Python testing framework.
+- [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) - Open-source Agent Skill and zero-dependency Go CLI (jops) for building, tracking, diagnosing, and verifying Jenkins CI/CD pipelines.
 - [JUnit](https://junit.org/) – Standard testing framework for Java applications.
 - [Keploy](https://keploy.io/) – Open-source API testing tool that turns recorded traffic into regression tests and mocks, run as a step in GitHub Actions, GitLab CI or Jenkins.
 
